@@ -1,0 +1,80 @@
+log4j:WARN No appenders could be found for logger (mondrian.olap.MondrianProperties).
+log4j:WARN Please initialize the log4j system properly.
+Axis #0:
+{[Lieu intervention].[Lieu intervention].[Normandie]}
+{[Lieu intervention].[Lieu intervention].[Bretagne]}
+Axis #1:
+{[Measures].[Chiffre d'affaires]}
+Axis #2:
+{[Date].[Standard].[2019].[1].[janvier]}
+{[Date].[Standard].[2019].[1].[février]}
+{[Date].[Standard].[2019].[1].[mars]}
+{[Date].[Standard].[2019].[2].[avril]}
+{[Date].[Standard].[2019].[2].[mai]}
+{[Date].[Standard].[2019].[2].[juin]}
+{[Date].[Standard].[2019].[3].[juillet]}
+{[Date].[Standard].[2019].[3].[août]}
+{[Date].[Standard].[2019].[3].[septembre]}
+{[Date].[Standard].[2019].[4].[octobre]}
+{[Date].[Standard].[2019].[4].[novembre]}
+{[Date].[Standard].[2019].[4].[décembre]}
+{[Date].[Standard].[2020].[1].[janvier]}
+{[Date].[Standard].[2020].[1].[février]}
+{[Date].[Standard].[2020].[1].[mars]}
+{[Date].[Standard].[2020].[2].[avril]}
+{[Date].[Standard].[2020].[2].[mai]}
+{[Date].[Standard].[2020].[2].[juin]}
+{[Date].[Standard].[2020].[3].[juillet]}
+{[Date].[Standard].[2020].[3].[août]}
+{[Date].[Standard].[2020].[3].[septembre]}
+{[Date].[Standard].[2020].[4].[octobre]}
+{[Date].[Standard].[2020].[4].[novembre]}
+{[Date].[Standard].[2020].[4].[décembre]}
+{[Date].[Standard].[2021].[1].[janvier]}
+{[Date].[Standard].[2021].[1].[février]}
+{[Date].[Standard].[2021].[1].[mars]}
+{[Date].[Standard].[2021].[2].[avril]}
+{[Date].[Standard].[2021].[2].[mai]}
+{[Date].[Standard].[2021].[2].[juin]}
+{[Date].[Standard].[2021].[3].[juillet]}
+{[Date].[Standard].[2021].[3].[août]}
+{[Date].[Standard].[2021].[3].[septembre]}
+{[Date].[Standard].[2021].[4].[octobre]}
+{[Date].[Standard].[2021].[4].[novembre]}
+{[Date].[Standard].[2021].[4].[décembre]}
+Row #0: 6 160,00
+Row #1: 7 112,00
+Row #2: 6 342,00
+Row #3: 6 172,00
+Row #4: 6 037,00
+Row #5: 5 498,00
+Row #6: 3 849,00
+Row #7: 5 671,00
+Row #8: 4 810,00
+Row #9: 5 307,00
+Row #10: 5 677,00
+Row #11: 4 547,00
+Row #12: 6 800,00
+Row #13: 4 660,00
+Row #14: 5 805,00
+Row #15: 
+Row #16: 2 161,00
+Row #17: 5 510,00
+Row #18: 3 764,00
+Row #19: 3 733,00
+Row #20: 7 182,00
+Row #21: 5 570,00
+Row #22: 5 107,00
+Row #23: 6 031,00
+Row #24: 5 897,00
+Row #25: 5 362,00
+Row #26: 6 166,00
+Row #27: 4 181,00
+Row #28: 4 768,00
+Row #29: 4 365,00
+Row #30: 5 233,00
+Row #31: 3 736,00
+Row #32: 3 404,00
+Row #33: 5 429,00
+Row #34: 7 241,00
+Row #35: 7 166,00

@@ -1,0 +1,13 @@
+-- Exercice 10 : visualiser le nombre et le prix moyen des prestations réalisées en Normandie, 
+-- et le nombre et le prix moyen de celles réalisées en Bretagne, pour chaque trimestre de 2020.
+SELECT CrossJoin({[Lieu intervention].[Normandie], [Lieu intervention].[Bretagne]},
+                 {[Measures].[Nombre de ventes], [Measures].[Prix moyen]}) ON COLUMNS,
+       [Date.Standard].[2020].CHILDREN ON ROWS
+FROM [Ventes]
+-- Résultat : T1 68/123,78 | 65/136,12 ; T2 29/130,10 | 30/129,93 ;
+--            T3 56/128,46 | 56/133,66 ; T4 62/127,69 | 66/133,20
+--    Observations :
+--  * Au 2e trimestre 2020, le nombre de ventes est divisé par deux dans les deux régions
+--    (aucune vente en avril 2020, peu en mai : premier confinement du COVID).
+--  * Le prix moyen, lui, reste stable (vers 124-136 €) : la crise a réduit le volume, pas les prix.
+--  * Les deux régions ont des volumes très proches ; la Bretagne est un peu plus chère.

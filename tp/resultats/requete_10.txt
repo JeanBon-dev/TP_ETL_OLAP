@@ -1,0 +1,30 @@
+log4j:WARN No appenders could be found for logger (mondrian.olap.MondrianProperties).
+log4j:WARN Please initialize the log4j system properly.
+Axis #0:
+{}
+Axis #1:
+{[Lieu intervention].[Lieu intervention].[Normandie], [Measures].[Nombre de ventes]}
+{[Lieu intervention].[Lieu intervention].[Normandie], [Measures].[Prix moyen]}
+{[Lieu intervention].[Lieu intervention].[Bretagne], [Measures].[Nombre de ventes]}
+{[Lieu intervention].[Lieu intervention].[Bretagne], [Measures].[Prix moyen]}
+Axis #2:
+{[Date].[Standard].[2020].[1]}
+{[Date].[Standard].[2020].[2]}
+{[Date].[Standard].[2020].[3]}
+{[Date].[Standard].[2020].[4]}
+Row #0: 68
+Row #0: 123,78
+Row #0: 65
+Row #0: 136,12
+Row #1: 29
+Row #1: 130,10
+Row #1: 30
+Row #1: 129,93
+Row #2: 56
+Row #2: 128,46
+Row #2: 56
+Row #2: 133,66
+Row #3: 62
+Row #3: 127,69
+Row #3: 66
+Row #3: 133,20

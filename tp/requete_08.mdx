@@ -1,0 +1,10 @@
+-- Exercice 8 : visualiser les nombres de ventes, en fonction de la région du client et de celle où la prestation a été réalisée.
+SELECT [Lieu intervention].[Région].MEMBERS ON COLUMNS,
+       [Client].[Région client].MEMBERS ON ROWS
+FROM [Ventes]
+WHERE ([Measures].[Nombre de ventes])
+--    Observations :
+--  * La diagonale domine : 11 750 ventes sur 15 000 (78 %) sont réalisées dans la région du client.
+--  * Les cases hors diagonale sont faibles mais non nulles : des clients se font dépanner
+--    ailleurs que chez eux (résidence secondaire, famille, adresse du client périmée...).
+--  * La colonne Mayotte est vide : la région existe dans Geography mais aucune vente n'y a eu lieu.

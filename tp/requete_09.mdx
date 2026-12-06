@@ -1,0 +1,12 @@
+-- Exercice 9 : visualiser le nombre et le prix moyen des ventes par département de réalisation de la prestation.
+-- "Prix moyen" est une mesure avec aggregator="avg" sur la colonne prix.
+SELECT {[Measures].[Nombre de ventes], [Measures].[Prix moyen]} ON COLUMNS,
+       [Lieu intervention].[Département].MEMBERS ON ROWS
+FROM [Ventes]
+--    Observations :
+--  * Le prix moyen est très homogène (autour de 130-140 €) dans presque tous les départements.
+--  * Deux exceptions nettes : Paris, nettement plus cher (vers 201 € sur 467 ventes)
+--    et le Calvados, nettement moins cher (environ 91 € sur 171 ventes) : politique tarifaire locale.
+--  * Le nombre de ventes varie beaucoup (13 en Lozère, 467 à Paris) : pour les petits
+--    départements, la moyenne porte sur peu de ventes et est donc peu fiable.
+--  * Mayotte n'a aucune vente (ligne vide).

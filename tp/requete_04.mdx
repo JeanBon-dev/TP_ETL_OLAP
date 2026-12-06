@@ -1,0 +1,8 @@
+-- Exercice 4 : comparer, mois par mois (janvier 2020, février 2020, etc.), et les mois étant affichés en toutes lettres, le chiffre d’affaire 
+-- des prestations réalisées en Normandie et celui des prestations réalisées en Bretagne.
+SELECT {[Lieu intervention].[Normandie], [Lieu intervention].[Bretagne]} ON COLUMNS,
+       Descendants({[Date.Standard].[2019] : [Date.Standard].[2021]}, [Date.Standard].[Mois]) ON ROWS
+FROM [Ventes]
+WHERE ([Measures].[Chiffre d'affaires])
+-- Remarques : les deux régions ont une CA comparable (quelques milliers d'euros par mois)
+-- avril 2020 est vide pour les deux régions (aucune vente pendant le premier confinement).

@@ -1,0 +1,80 @@
+log4j:WARN No appenders could be found for logger (mondrian.olap.MondrianProperties).
+log4j:WARN Please initialize the log4j system properly.
+Axis #0:
+{}
+Axis #1:
+{[Measures].[Chiffre d'affaires]}
+{[Measures].[Nombre de ventes]}
+Axis #2:
+{[Date].[Heure].[0]}
+{[Date].[Heure].[1]}
+{[Date].[Heure].[2]}
+{[Date].[Heure].[3]}
+{[Date].[Heure].[4]}
+{[Date].[Heure].[5]}
+{[Date].[Heure].[6]}
+{[Date].[Heure].[7]}
+{[Date].[Heure].[8]}
+{[Date].[Heure].[9]}
+{[Date].[Heure].[10]}
+{[Date].[Heure].[11]}
+{[Date].[Heure].[12]}
+{[Date].[Heure].[13]}
+{[Date].[Heure].[14]}
+{[Date].[Heure].[15]}
+{[Date].[Heure].[16]}
+{[Date].[Heure].[17]}
+{[Date].[Heure].[18]}
+{[Date].[Heure].[19]}
+{[Date].[Heure].[20]}
+{[Date].[Heure].[21]}
+{[Date].[Heure].[22]}
+{[Date].[Heure].[23]}
+Row #0: 
+Row #0: 
+Row #1: 
+Row #1: 
+Row #2: 
+Row #2: 
+Row #3: 
+Row #3: 
+Row #4: 
+Row #4: 
+Row #5: 
+Row #5: 
+Row #6: 
+Row #6: 
+Row #7: 
+Row #7: 
+Row #8: 7 447,00
+Row #8: 54
+Row #9: 15 024,00
+Row #9: 110
+Row #10: 118 509,00
+Row #10: 866
+Row #11: 251 366,00
+Row #11: 1 854
+Row #12: 243 096,00
+Row #12: 1 792
+Row #13: 250 624,00
+Row #13: 1 836
+Row #14: 238 610,00
+Row #14: 1 765
+Row #15: 238 881,00
+Row #15: 1 747
+Row #16: 236 072,00
+Row #16: 1 737
+Row #17: 248 777,00
+Row #17: 1 830
+Row #18: 148 813,00
+Row #18: 1 091
+Row #19: 16 217,00
+Row #19: 117
+Row #20: 18 043,00
+Row #20: 130
+Row #21: 9 690,00
+Row #21: 71
+Row #22: 
+Row #22: 
+Row #23: 
+Row #23:

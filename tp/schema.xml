@@ -1,0 +1,73 @@
+<?xml version="1.0"?>
+<!-- Schéma du cube "Ventes" construit sur l'entrepôt du TP ETL (datawarehouse.db) -->
+<Schema name="Ventes">
+
+  <Cube name="Ventes" defaultMeasure="Chiffre d'affaires">
+
+    <!-- Table des faits : une ligne par vente de prestation -->
+    <Table name="FAITS_VENTES" />
+
+    <!-- Dimension temporelle : date de début de la prestation -->
+    <Dimension name="Date" foreignKey="fk_date_debut">
+
+      <!-- Hiérarchie naturelle : année > trimestre > mois > jour -->
+      <Hierarchy name="Standard" hasAll="true" primaryKey="utc">
+        <Table name="Dates" />
+        <Level name="Année" column="year" uniqueMembers="true" />
+        <Level name="Trimestre" column="quarter" />
+        <Level name="Mois" column="month_name" ordinalColumn="month_number" />
+        <Level name="Jour" column="day_number_within_month" type="Numeric" />
+      </Hierarchy>
+
+      <!-- Hiérarchie dédiée (exercice 6) : heure de la journée, tous jours confondus -->
+      <Hierarchy name="Heure" hasAll="true" primaryKey="utc">
+        <Table name="Dates" />
+        <Level name="Heure" column="hour" type="Numeric" uniqueMembers="true" />
+      </Hierarchy>
+
+      <!-- Hiérarchie dédiée (exercice 7) : jour du mois, tous mois confondus -->
+      <Hierarchy name="Jour du mois" hasAll="true" primaryKey="utc">
+        <Table name="Dates" />
+        <Level name="Jour du mois" column="day_number_within_month" type="Numeric" uniqueMembers="true" />
+      </Hierarchy>
+
+    </Dimension>
+
+    <!-- Lieu où la prestation a été réalisée -->
+    <Dimension name="Lieu intervention" foreignKey="fk_geo_intervention">
+      <Hierarchy hasAll="true" allMemberName="Toute la France" primaryKey="id">
+        <Table name="Geography" />
+        <Level name="Région" column="region_name" uniqueMembers="true" />
+        <Level name="Département" column="department_name" uniqueMembers="true" />
+        <Level name="Ville" column="city_name" />
+      </Hierarchy>
+    </Dimension>
+
+    <!-- Localisation du client (adresse du client) -->
+    <Dimension name="Client" foreignKey="sk_client">
+      <Hierarchy hasAll="true" allMemberName="Tous les clients" primaryKey="sk_client">
+        <Table name="DIM_CLIENTS" />
+        <Level name="Région client" column="region_name" uniqueMembers="true" />
+        <Level name="Département client" column="department_name" uniqueMembers="true" />
+        <Level name="Ville client" column="ville" />
+      </Hierarchy>
+    </Dimension>
+
+    <!-- Prestation vendue : catégorie > prestation -->
+    <Dimension name="Prestation" foreignKey="code_prestation">
+      <Hierarchy hasAll="true" allMemberName="Toutes les prestations" primaryKey="code_prestation">
+        <Table name="DIM_PRESTATIONS" />
+        <Level name="Catégorie" column="categorie" uniqueMembers="true" />
+        <Level name="Prestation" column="nom_prestation" uniqueMembers="true" />
+      </Hierarchy>
+    </Dimension>
+
+    <!-- Mesures -->
+    <Measure name="Chiffre d'affaires" column="prix" aggregator="sum" datatype="Numeric" formatString="#,##0.00" />
+    <Measure name="Nombre de ventes" column="id_fait" aggregator="count" datatype="Integer" />
+    <Measure name="Prix moyen" column="prix" aggregator="avg" datatype="Numeric" formatString="#,##0.00" />
+    <Measure name="Durée moyenne (min)" column="duree_minutes" aggregator="avg" datatype="Numeric" formatString="#,##0.0" />
+
+  </Cube>
+
+</Schema>

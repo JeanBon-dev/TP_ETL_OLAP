@@ -1,0 +1,8 @@
+-- Exercice 5 : visualiser le chiffre d’affaires total par mois, les mois étant affichés en toutes lettres et les ventes étant cumulées 
+-- seulement sur celles ayant été réalisées en Normandie et en Bretagne.
+-- Le slicer (WHERE) contient un ENSEMBLE de deux membres : Mondrian agrège (somme) les deux régions.
+SELECT [Measures].[Chiffre d'affaires] ON COLUMNS,
+       Descendants({[Date.Standard].[2019] : [Date.Standard].[2021]}, [Date.Standard].[Mois]) ON ROWS
+FROM [Ventes]
+WHERE ({[Lieu intervention].[Normandie], [Lieu intervention].[Bretagne]})
+-- Vérification : chaque ligne = somme des deux colonnes de l'exercice 4 (ex. janvier 2019 : 2 971 + 3 189 = 6 160). Avril 2020 est vide (confinement).

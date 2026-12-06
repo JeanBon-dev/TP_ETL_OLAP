@@ -1,0 +1,16 @@
+-- Exercice 11 : visualiser les durées moyennes d’intervention, en fonction de la catégorie de prestation, 
+-- de la région où la prestation a été réalisée, et du trimestre.
+-- Trois dimensions sur deux axes : on croise catégorie x trimestre en colonnes, régions en lignes.
+-- NON EMPTY supprime les colonnes vides (les trimestres de 2022, sans aucune vente).
+SELECT NON EMPTY CrossJoin([Prestation].[Catégorie].MEMBERS,
+                           [Date.Standard].[Trimestre].MEMBERS) ON COLUMNS,
+       [Lieu intervention].[Région].MEMBERS ON ROWS
+FROM [Ventes]
+WHERE ([Measures].[Durée moyenne (min)])
+-- Observations :
+--  * Les dépannages durent environ 2,5 fois plus longtemps que les installations
+--    (vers 180 min contre environ 75 min en moyenne).
+--  * Ces durées sont stables d'un trimestre à l'autre et d'une région à l'autre ;
+--    les seuls écarts notables concernent les petites régions (Corse, Outre-mer) où la moyenne
+--    porte sur très peu de ventes.
+--  * Le trimestre 2 2020 a toujours des valeurs (mai-juin) malgré le confinement d'avril.

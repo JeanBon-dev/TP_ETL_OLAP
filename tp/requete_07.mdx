@@ -1,0 +1,10 @@
+-- Exercice 7 : même requête pour les jours du mois.
+-- Utilise la hiérarchie dédiée [Date.Jour du mois] (colonne day_number_within_month de Dates).
+SELECT {[Measures].[Chiffre d'affaires], [Measures].[Nombre de ventes]} ON COLUMNS,
+       [Date.Jour du mois].[Jour du mois].MEMBERS ON ROWS
+FROM [Ventes]
+--    Observations :
+--  * Les 9 premiers jours du mois concentrent beaucoup plus de ventes (vers 1 050 à 1 100 chacun)
+--    que les jours 10 à 30 (~210 à 270 chacun) : environ 4 fois plus.
+--  * Le 31 a environ moitié moins de ventes (127) : seuls 7 mois sur 12 ont un 31 ;
+--    les 29 et 30 sont légèrement en dessous (février n'en a pas).

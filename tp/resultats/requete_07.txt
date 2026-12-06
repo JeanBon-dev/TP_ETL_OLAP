@@ -1,0 +1,101 @@
+log4j:WARN No appenders could be found for logger (mondrian.olap.MondrianProperties).
+log4j:WARN Please initialize the log4j system properly.
+Axis #0:
+{}
+Axis #1:
+{[Measures].[Chiffre d'affaires]}
+{[Measures].[Nombre de ventes]}
+Axis #2:
+{[Date].[Jour du mois].[1]}
+{[Date].[Jour du mois].[2]}
+{[Date].[Jour du mois].[3]}
+{[Date].[Jour du mois].[4]}
+{[Date].[Jour du mois].[5]}
+{[Date].[Jour du mois].[6]}
+{[Date].[Jour du mois].[7]}
+{[Date].[Jour du mois].[8]}
+{[Date].[Jour du mois].[9]}
+{[Date].[Jour du mois].[10]}
+{[Date].[Jour du mois].[11]}
+{[Date].[Jour du mois].[12]}
+{[Date].[Jour du mois].[13]}
+{[Date].[Jour du mois].[14]}
+{[Date].[Jour du mois].[15]}
+{[Date].[Jour du mois].[16]}
+{[Date].[Jour du mois].[17]}
+{[Date].[Jour du mois].[18]}
+{[Date].[Jour du mois].[19]}
+{[Date].[Jour du mois].[20]}
+{[Date].[Jour du mois].[21]}
+{[Date].[Jour du mois].[22]}
+{[Date].[Jour du mois].[23]}
+{[Date].[Jour du mois].[24]}
+{[Date].[Jour du mois].[25]}
+{[Date].[Jour du mois].[26]}
+{[Date].[Jour du mois].[27]}
+{[Date].[Jour du mois].[28]}
+{[Date].[Jour du mois].[29]}
+{[Date].[Jour du mois].[30]}
+{[Date].[Jour du mois].[31]}
+Row #0: 147 027,00
+Row #0: 1 084
+Row #1: 148 119,00
+Row #1: 1 087
+Row #2: 152 197,00
+Row #2: 1 105
+Row #3: 140 804,00
+Row #3: 1 037
+Row #4: 142 367,00
+Row #4: 1 050
+Row #5: 144 316,00
+Row #5: 1 066
+Row #6: 150 229,00
+Row #6: 1 095
+Row #7: 151 089,00
+Row #7: 1 109
+Row #8: 146 950,00
+Row #8: 1 086
+Row #9: 33 667,00
+Row #9: 245
+Row #10: 34 044,00
+Row #10: 250
+Row #11: 34 286,00
+Row #11: 251
+Row #12: 35 462,00
+Row #12: 269
+Row #13: 37 642,00
+Row #13: 272
+Row #14: 34 009,00
+Row #14: 249
+Row #15: 27 473,00
+Row #15: 206
+Row #16: 29 183,00
+Row #16: 220
+Row #17: 34 227,00
+Row #17: 251
+Row #18: 31 867,00
+Row #18: 233
+Row #19: 34 422,00
+Row #19: 258
+Row #20: 33 018,00
+Row #20: 242
+Row #21: 31 999,00
+Row #21: 235
+Row #22: 32 031,00
+Row #22: 238
+Row #23: 35 792,00
+Row #23: 260
+Row #24: 33 409,00
+Row #24: 243
+Row #25: 33 671,00
+Row #25: 248
+Row #26: 35 245,00
+Row #26: 262
+Row #27: 35 497,00
+Row #27: 260
+Row #28: 31 050,00
+Row #28: 224
+Row #29: 32 249,00
+Row #29: 238
+Row #30: 17 828,00
+Row #30: 127

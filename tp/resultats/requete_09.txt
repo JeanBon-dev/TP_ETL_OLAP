@@ -1,0 +1,311 @@
+log4j:WARN No appenders could be found for logger (mondrian.olap.MondrianProperties).
+log4j:WARN Please initialize the log4j system properly.
+Axis #0:
+{}
+Axis #1:
+{[Measures].[Nombre de ventes]}
+{[Measures].[Prix moyen]}
+Axis #2:
+{[Lieu intervention].[Lieu intervention].[Auvergne-Rhône-Alpes].[Ain]}
+{[Lieu intervention].[Lieu intervention].[Auvergne-Rhône-Alpes].[Allier]}
+{[Lieu intervention].[Lieu intervention].[Auvergne-Rhône-Alpes].[Ardèche]}
+{[Lieu intervention].[Lieu intervention].[Auvergne-Rhône-Alpes].[Cantal]}
+{[Lieu intervention].[Lieu intervention].[Auvergne-Rhône-Alpes].[Drôme]}
+{[Lieu intervention].[Lieu intervention].[Auvergne-Rhône-Alpes].[Haute-Loire]}
+{[Lieu intervention].[Lieu intervention].[Auvergne-Rhône-Alpes].[Haute-Savoie]}
+{[Lieu intervention].[Lieu intervention].[Auvergne-Rhône-Alpes].[Isère]}
+{[Lieu intervention].[Lieu intervention].[Auvergne-Rhône-Alpes].[Loire]}
+{[Lieu intervention].[Lieu intervention].[Auvergne-Rhône-Alpes].[Puy-de-Dôme]}
+{[Lieu intervention].[Lieu intervention].[Auvergne-Rhône-Alpes].[Rhône]}
+{[Lieu intervention].[Lieu intervention].[Auvergne-Rhône-Alpes].[Savoie]}
+{[Lieu intervention].[Lieu intervention].[Bourgogne-Franche-Comté].[Côte-d'Or]}
+{[Lieu intervention].[Lieu intervention].[Bourgogne-Franche-Comté].[Doubs]}
+{[Lieu intervention].[Lieu intervention].[Bourgogne-Franche-Comté].[Haute-Saône]}
+{[Lieu intervention].[Lieu intervention].[Bourgogne-Franche-Comté].[Jura]}
+{[Lieu intervention].[Lieu intervention].[Bourgogne-Franche-Comté].[Nièvre]}
+{[Lieu intervention].[Lieu intervention].[Bourgogne-Franche-Comté].[Saône-et-Loire]}
+{[Lieu intervention].[Lieu intervention].[Bourgogne-Franche-Comté].[Territoire de Belfort]}
+{[Lieu intervention].[Lieu intervention].[Bourgogne-Franche-Comté].[Yonne]}
+{[Lieu intervention].[Lieu intervention].[Bretagne].[Côtes-d'Armor]}
+{[Lieu intervention].[Lieu intervention].[Bretagne].[Finistère]}
+{[Lieu intervention].[Lieu intervention].[Bretagne].[Ille-et-Vilaine]}
+{[Lieu intervention].[Lieu intervention].[Bretagne].[Morbihan]}
+{[Lieu intervention].[Lieu intervention].[Centre-Val de Loire].[Cher]}
+{[Lieu intervention].[Lieu intervention].[Centre-Val de Loire].[Eure-et-Loir]}
+{[Lieu intervention].[Lieu intervention].[Centre-Val de Loire].[Indre]}
+{[Lieu intervention].[Lieu intervention].[Centre-Val de Loire].[Indre-et-Loire]}
+{[Lieu intervention].[Lieu intervention].[Centre-Val de Loire].[Loir-et-Cher]}
+{[Lieu intervention].[Lieu intervention].[Centre-Val de Loire].[Loiret]}
+{[Lieu intervention].[Lieu intervention].[Corse].[Corse-du-Sud]}
+{[Lieu intervention].[Lieu intervention].[Corse].[Haute-Corse]}
+{[Lieu intervention].[Lieu intervention].[Grand Est].[Ardennes]}
+{[Lieu intervention].[Lieu intervention].[Grand Est].[Aube]}
+{[Lieu intervention].[Lieu intervention].[Grand Est].[Bas-Rhin]}
+{[Lieu intervention].[Lieu intervention].[Grand Est].[Haut-Rhin]}
+{[Lieu intervention].[Lieu intervention].[Grand Est].[Haute-Marne]}
+{[Lieu intervention].[Lieu intervention].[Grand Est].[Marne]}
+{[Lieu intervention].[Lieu intervention].[Grand Est].[Meurthe-et-Moselle]}
+{[Lieu intervention].[Lieu intervention].[Grand Est].[Meuse]}
+{[Lieu intervention].[Lieu intervention].[Grand Est].[Moselle]}
+{[Lieu intervention].[Lieu intervention].[Grand Est].[Vosges]}
+{[Lieu intervention].[Lieu intervention].[Guadeloupe].[Guadeloupe]}
+{[Lieu intervention].[Lieu intervention].[Guyane].[Guyane]}
+{[Lieu intervention].[Lieu intervention].[Hauts-de-France].[Aisne]}
+{[Lieu intervention].[Lieu intervention].[Hauts-de-France].[Nord]}
+{[Lieu intervention].[Lieu intervention].[Hauts-de-France].[Oise]}
+{[Lieu intervention].[Lieu intervention].[Hauts-de-France].[Pas-de-Calais]}
+{[Lieu intervention].[Lieu intervention].[Hauts-de-France].[Somme]}
+{[Lieu intervention].[Lieu intervention].[La Réunion].[La Réunion]}
+{[Lieu intervention].[Lieu intervention].[Martinique].[Martinique]}
+{[Lieu intervention].[Lieu intervention].[Mayotte].[Mayotte]}
+{[Lieu intervention].[Lieu intervention].[Normandie].[Calvados]}
+{[Lieu intervention].[Lieu intervention].[Normandie].[Eure]}
+{[Lieu intervention].[Lieu intervention].[Normandie].[Manche]}
+{[Lieu intervention].[Lieu intervention].[Normandie].[Orne]}
+{[Lieu intervention].[Lieu intervention].[Normandie].[Seine-Maritime]}
+{[Lieu intervention].[Lieu intervention].[Nouvelle-Aquitaine].[Charente]}
+{[Lieu intervention].[Lieu intervention].[Nouvelle-Aquitaine].[Charente-Maritime]}
+{[Lieu intervention].[Lieu intervention].[Nouvelle-Aquitaine].[Corrèze]}
+{[Lieu intervention].[Lieu intervention].[Nouvelle-Aquitaine].[Creuse]}
+{[Lieu intervention].[Lieu intervention].[Nouvelle-Aquitaine].[Deux-Sèvres]}
+{[Lieu intervention].[Lieu intervention].[Nouvelle-Aquitaine].[Dordogne]}
+{[Lieu intervention].[Lieu intervention].[Nouvelle-Aquitaine].[Gironde]}
+{[Lieu intervention].[Lieu intervention].[Nouvelle-Aquitaine].[Haute-Vienne]}
+{[Lieu intervention].[Lieu intervention].[Nouvelle-Aquitaine].[Landes]}
+{[Lieu intervention].[Lieu intervention].[Nouvelle-Aquitaine].[Lot-et-Garonne]}
+{[Lieu intervention].[Lieu intervention].[Nouvelle-Aquitaine].[Pyrénées-Atlantiques]}
+{[Lieu intervention].[Lieu intervention].[Nouvelle-Aquitaine].[Vienne]}
+{[Lieu intervention].[Lieu intervention].[Occitanie].[Ariège]}
+{[Lieu intervention].[Lieu intervention].[Occitanie].[Aude]}
+{[Lieu intervention].[Lieu intervention].[Occitanie].[Aveyron]}
+{[Lieu intervention].[Lieu intervention].[Occitanie].[Gard]}
+{[Lieu intervention].[Lieu intervention].[Occitanie].[Gers]}
+{[Lieu intervention].[Lieu intervention].[Occitanie].[Haute-Garonne]}
+{[Lieu intervention].[Lieu intervention].[Occitanie].[Hautes-Pyrénées]}
+{[Lieu intervention].[Lieu intervention].[Occitanie].[Hérault]}
+{[Lieu intervention].[Lieu intervention].[Occitanie].[Lot]}
+{[Lieu intervention].[Lieu intervention].[Occitanie].[Lozère]}
+{[Lieu intervention].[Lieu intervention].[Occitanie].[Pyrénées-Orientales]}
+{[Lieu intervention].[Lieu intervention].[Occitanie].[Tarn]}
+{[Lieu intervention].[Lieu intervention].[Occitanie].[Tarn-et-Garonne]}
+{[Lieu intervention].[Lieu intervention].[Pays de la Loire].[Loire-Atlantique]}
+{[Lieu intervention].[Lieu intervention].[Pays de la Loire].[Maine-et-Loire]}
+{[Lieu intervention].[Lieu intervention].[Pays de la Loire].[Mayenne]}
+{[Lieu intervention].[Lieu intervention].[Pays de la Loire].[Sarthe]}
+{[Lieu intervention].[Lieu intervention].[Pays de la Loire].[Vendée]}
+{[Lieu intervention].[Lieu intervention].[Provence-Alpes-Côte d'Azur].[Alpes-de-Haute-Provence]}
+{[Lieu intervention].[Lieu intervention].[Provence-Alpes-Côte d'Azur].[Alpes-Maritimes]}
+{[Lieu intervention].[Lieu intervention].[Provence-Alpes-Côte d'Azur].[Bouches-du-Rhône]}
+{[Lieu intervention].[Lieu intervention].[Provence-Alpes-Côte d'Azur].[Hautes-Alpes]}
+{[Lieu intervention].[Lieu intervention].[Provence-Alpes-Côte d'Azur].[Var]}
+{[Lieu intervention].[Lieu intervention].[Provence-Alpes-Côte d'Azur].[Vaucluse]}
+{[Lieu intervention].[Lieu intervention].[Île-de-France].[Essonne]}
+{[Lieu intervention].[Lieu intervention].[Île-de-France].[Hauts-de-Seine]}
+{[Lieu intervention].[Lieu intervention].[Île-de-France].[Paris]}
+{[Lieu intervention].[Lieu intervention].[Île-de-France].[Seine-et-Marne]}
+{[Lieu intervention].[Lieu intervention].[Île-de-France].[Seine-Saint-Denis]}
+{[Lieu intervention].[Lieu intervention].[Île-de-France].[Val-d'Oise]}
+{[Lieu intervention].[Lieu intervention].[Île-de-France].[Val-de-Marne]}
+{[Lieu intervention].[Lieu intervention].[Île-de-France].[Yvelines]}
+Row #0: 132
+Row #0: 133,35
+Row #1: 71
+Row #1: 137,10
+Row #2: 83
+Row #2: 132,59
+Row #3: 46
+Row #3: 132,93
+Row #4: 129
+Row #4: 127,88
+Row #5: 60
+Row #5: 134,07
+Row #6: 179
+Row #6: 132,61
+Row #7: 281
+Row #7: 132,21
+Row #8: 198
+Row #8: 135,33
+Row #9: 128
+Row #9: 129,68
+Row #10: 393
+Row #10: 135,73
+Row #11: 101
+Row #11: 135,01
+Row #12: 134
+Row #12: 135,43
+Row #13: 125
+Row #13: 129,50
+Row #14: 67
+Row #14: 135,34
+Row #15: 41
+Row #15: 129,44
+Row #16: 53
+Row #16: 132,47
+Row #17: 133
+Row #17: 134,74
+Row #18: 37
+Row #18: 138,84
+Row #19: 60
+Row #19: 139,20
+Row #20: 116
+Row #20: 137,05
+Row #21: 183
+Row #21: 133,27
+Row #22: 250
+Row #22: 131,99
+Row #23: 198
+Row #23: 135,41
+Row #24: 66
+Row #24: 136,64
+Row #25: 88
+Row #25: 138,40
+Row #26: 33
+Row #26: 136,30
+Row #27: 96
+Row #27: 129,09
+Row #28: 68
+Row #28: 135,75
+Row #29: 158
+Row #29: 133,95
+Row #30: 31
+Row #30: 133,00
+Row #31: 32
+Row #31: 128,81
+Row #32: 67
+Row #32: 135,01
+Row #33: 79
+Row #33: 134,90
+Row #34: 286
+Row #34: 134,49
+Row #35: 155
+Row #35: 136,39
+Row #36: 36
+Row #36: 135,47
+Row #37: 125
+Row #37: 134,06
+Row #38: 141
+Row #38: 135,90
+Row #39: 44
+Row #39: 137,91
+Row #40: 234
+Row #40: 133,51
+Row #41: 64
+Row #41: 132,20
+Row #42: 69
+Row #42: 132,36
+Row #43: 50
+Row #43: 140,74
+Row #44: 126
+Row #44: 140,33
+Row #45: 584
+Row #45: 131,94
+Row #46: 193
+Row #46: 135,76
+Row #47: 336
+Row #47: 134,33
+Row #48: 134
+Row #48: 140,71
+Row #49: 197
+Row #49: 134,68
+Row #50: 91
+Row #50: 133,62
+Row #51: 
+Row #51: 
+Row #52: 171
+Row #52: 90,59
+Row #53: 116
+Row #53: 133,94
+Row #54: 83
+Row #54: 138,31
+Row #55: 62
+Row #55: 134,40
+Row #56: 267
+Row #56: 133,03
+Row #57: 94
+Row #57: 131,51
+Row #58: 123
+Row #58: 133,37
+Row #59: 49
+Row #59: 130,63
+Row #60: 39
+Row #60: 133,51
+Row #61: 98
+Row #61: 134,35
+Row #62: 105
+Row #62: 144,16
+Row #63: 369
+Row #63: 134,44
+Row #64: 90
+Row #64: 136,56
+Row #65: 132
+Row #65: 134,93
+Row #66: 89
+Row #66: 135,03
+Row #67: 140
+Row #67: 138,24
+Row #68: 100
+Row #68: 134,62
+Row #69: 24
+Row #69: 122,17
+Row #70: 102
+Row #70: 128,48
+Row #71: 51
+Row #71: 136,69
+Row #72: 192
+Row #72: 131,92
+Row #73: 52
+Row #73: 135,50
+Row #74: 345
+Row #74: 135,68
+Row #75: 48
+Row #75: 132,46
+Row #76: 250
+Row #76: 134,25
+Row #77: 38
+Row #77: 131,63
+Row #78: 13
+Row #78: 144,00
+Row #79: 119
+Row #79: 133,91
+Row #80: 82
+Row #80: 135,55
+Row #81: 51
+Row #81: 138,31
+Row #82: 304
+Row #82: 136,03
+Row #83: 182
+Row #83: 131,26
+Row #84: 60
+Row #84: 135,27
+Row #85: 146
+Row #85: 133,56
+Row #86: 165
+Row #86: 132,84
+Row #87: 41
+Row #87: 135,61
+Row #88: 274
+Row #88: 137,86
+Row #89: 416
+Row #89: 134,59
+Row #90: 38
+Row #90: 133,84
+Row #91: 286
+Row #91: 135,24
+Row #92: 121
+Row #92: 127,86
+Row #93: 310
+Row #93: 137,65
+Row #94: 336
+Row #94: 136,54
+Row #95: 467
+Row #95: 201,02
+Row #96: 300
+Row #96: 134,93
+Row #97: 338
+Row #97: 135,23
+Row #98: 280
+Row #98: 133,19
+Row #99: 369
+Row #99: 134,42
+Row #100: 292
+Row #100: 136,21

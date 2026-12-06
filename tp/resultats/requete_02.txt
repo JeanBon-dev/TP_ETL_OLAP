@@ -1,0 +1,7 @@
+log4j:WARN No appenders could be found for logger (mondrian.olap.MondrianProperties).
+log4j:WARN Please initialize the log4j system properly.
+Axis #0:
+{}
+Axis #1:
+{[Measures].[Chiffre d'affaires]}
+Row #0: 2 041 169,00

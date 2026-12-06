@@ -1,0 +1,11 @@
+-- Exercice 6 : visualiser le chiffre d’affaires et le nombre de ventes par heure de la journée (cumulés sur toute la période).
+SELECT {[Measures].[Chiffre d'affaires], [Measures].[Nombre de ventes]} ON COLUMNS,
+       [Date.Heure].[Heure].MEMBERS ON ROWS
+FROM [Ventes]
+--    Observations :
+--  * Aucune vente la nuit (0 h à 7 h, 22 h et 23 h : cases vides donc rien à 4 h du matin).
+--  * Presque toutes les ventes (environ 1 750 à 1 850 par heure) sont entre 11 h et 17 h, avec un démarrage
+--    à 10 h et une queue à 18 h ; quelques ventes isolées à 8-9 h et 19-21 h.
+--  * Ces heures sont DÉCALÉES de +1 h (hiver) / +2 h (été) par rapport aux données sources
+--    (où les prestations commencent entre 7 h et 19 h, surtout 9 h-16 h) : l'ETL a stocké l'heure
+--    locale avec le suffixe "Z" (UTC), puis la table Dates la reconvertit en heure de Paris.
